@@ -1,0 +1,321 @@
+/*!***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[9].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[9].use[3]!./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[11].oneOf[9].use[4]!./node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[11].oneOf[9].use[5]!./components/ui/Input.module.scss ***!
+  \***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/**
+ * @fileoverview Input component styles
+ * @author Auth Dashboard App
+ * @version 1.0.0
+ */
+.Input_inputWrapper__IawhN {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  direction: rtl;
+}
+.Input_inputWrapper__IawhN .Input_label__g3orr {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.25rem;
+  font-family: "Vazirmatn", sans-serif;
+  font-feature-settings: "ss01";
+}
+.Input_inputWrapper__IawhN .Input_input__0dLHm {
+  padding: 0.75rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-family: "Vazirmatn", sans-serif;
+  font-feature-settings: "ss01";
+  transition: all 0.2s ease-in-out;
+  background-color: #ffffff;
+  text-align: right;
+  direction: rtl;
+}
+.Input_inputWrapper__IawhN .Input_input__0dLHm:focus {
+  outline: none;
+  border-color: #3b82f6;
+  background-color: #ffffff;
+}
+.Input_inputWrapper__IawhN .Input_input__0dLHm:hover {
+  border-color: #9ca3af;
+  background-color: #ffffff;
+}
+.Input_inputWrapper__IawhN .Input_input__0dLHm.Input_error__RwvQK {
+  border-color: #ef4444;
+  background-color: #fef2f2;
+}
+.Input_inputWrapper__IawhN .Input_input__0dLHm.Input_error__RwvQK:focus {
+  border-color: #ef4444;
+}
+.Input_inputWrapper__IawhN .Input_input__0dLHm::placeholder {
+  color: #9ca3af;
+  font-weight: 400;
+}
+.Input_inputWrapper__IawhN .Input_errorMessage__XtPl5 {
+  font-size: 0.7rem;
+  color: #ef4444;
+  margin-top: 0.25rem;
+  font-weight: 500;
+  text-align: right;
+  font-family: "Vazirmatn", sans-serif;
+  font-feature-settings: "ss01";
+}
+
+@media (prefers-color-scheme: dark) {
+  .Input_inputWrapper__IawhN .Input_label__g3orr {
+    color: #e5e7eb;
+  }
+  .Input_inputWrapper__IawhN .Input_input__0dLHm {
+    background-color: #1f2937;
+    border-color: #4b5563;
+    color: #f9fafb;
+  }
+  .Input_inputWrapper__IawhN .Input_input__0dLHm:focus {
+    background-color: #374151;
+  }
+  .Input_inputWrapper__IawhN .Input_input__0dLHm:hover {
+    border-color: #6b7280;
+    background-color: #374151;
+  }
+  .Input_inputWrapper__IawhN .Input_input__0dLHm::placeholder {
+    color: #9ca3af;
+  }
+  .Input_inputWrapper__IawhN .Input_errorMessage__XtPl5 {
+    color: #f87171;
+  }
+}
+/*!****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[9].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[9].use[3]!./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[11].oneOf[9].use[4]!./node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[11].oneOf[9].use[5]!./components/ui/Button.module.scss ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/**
+ * @fileoverview Button component styles
+ * @author Auth Dashboard App
+ * @version 1.0.0
+ */
+.Button_button__wJ2oa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+  border: none;
+  font-family: "Vazirmatn", sans-serif;
+  font-feature-settings: "ss01";
+}
+.Button_button__wJ2oa:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none !important;
+}
+.Button_button__wJ2oa:focus {
+  outline: none;
+}
+.Button_button__wJ2oa.Button_sm__eEMwh {
+  padding: 0.5rem 1rem;
+  font-size: 0.75rem;
+  border-radius: 0.375rem;
+}
+.Button_button__wJ2oa.Button_md__vJ78A {
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  border-radius: 0.5rem;
+}
+.Button_button__wJ2oa.Button_lg__dz5rf {
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+}
+.Button_button__wJ2oa.Button_primary__LZ1Qi {
+  background: #3b82f6;
+  color: #ffffff;
+}
+.Button_button__wJ2oa.Button_primary__LZ1Qi:hover:not(:disabled) {
+  background: #2563eb;
+  transform: translateY(-1px);
+}
+.Button_button__wJ2oa.Button_primary__LZ1Qi:active:not(:disabled) {
+  background: #1d4ed8;
+  transform: translateY(0);
+}
+.Button_button__wJ2oa.Button_secondary__wCYus {
+  background: #f8fafc;
+  color: #374151;
+  border: 1px solid #e2e8f0;
+}
+.Button_button__wJ2oa.Button_secondary__wCYus:hover:not(:disabled) {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  transform: translateY(-1px);
+}
+.Button_button__wJ2oa.Button_secondary__wCYus:active:not(:disabled) {
+  background: #e2e8f0;
+  transform: translateY(0);
+}
+.Button_button__wJ2oa .Button_spinner__mwluG {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid transparent;
+  border-top: 2px solid currentColor;
+  border-radius: 50%;
+  animation: Button_spin__RJyHj 1s linear infinite;
+  margin-left: 0.5rem;
+}
+.Button_button__wJ2oa .Button_spinner__mwluG .Button_spinnerInner__q0ccZ {
+  display: none;
+}
+
+@keyframes Button_spin__RJyHj {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-color-scheme: dark) {
+  .Button_button__wJ2oa.Button_secondary__wCYus {
+    background: #374151;
+    color: #f9fafb;
+    border-color: #4b5563;
+  }
+  .Button_button__wJ2oa.Button_secondary__wCYus:hover:not(:disabled) {
+    background: #4b5563;
+    border-color: #6b7280;
+  }
+  .Button_button__wJ2oa.Button_secondary__wCYus:active:not(:disabled) {
+    background: #4b5563;
+  }
+}
+/*!*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[9].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[9].use[3]!./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[11].oneOf[9].use[4]!./node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[11].oneOf[9].use[5]!./app/auth/page.module.scss ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/**
+ * @fileoverview Authentication page styles
+ * @author Auth Dashboard App
+ * @version 1.0.0
+ */
+.page_container__VR9j1 {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8fafc;
+  padding: 1rem;
+  direction: rtl;
+  font-family: "Vazirmatn", sans-serif;
+  font-feature-settings: "ss01";
+}
+.page_container__VR9j1 .page_card__Xczdt {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px;
+  animation: page_slideUp__ca70J 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.page_container__VR9j1 .page_card__Xczdt .page_header__fsg_D {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.page_container__VR9j1 .page_card__Xczdt .page_header__fsg_D .page_title__TMs3p {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+.page_container__VR9j1 .page_card__Xczdt .page_header__fsg_D .page_subtitle__UyXSS {
+  color: #64748b;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  font-weight: 400;
+}
+.page_container__VR9j1 .page_card__Xczdt .page_form__XvCU1 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.page_container__VR9j1 .page_card__Xczdt .page_form__XvCU1 .page_error__haG9W {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #dc2626;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-align: center;
+}
+.page_container__VR9j1 .page_card__Xczdt .page_form__XvCU1 .page_submitButton__xZz2a {
+  width: 100%;
+  margin-top: 0.5rem;
+  height: 2.75rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  transition: all 0.2s ease-in-out;
+}
+.page_container__VR9j1 .page_card__Xczdt .page_form__XvCU1 .page_submitButton__xZz2a:hover {
+  transform: translateY(-1px);
+}
+.page_container__VR9j1 .page_card__Xczdt .page_form__XvCU1 .page_submitButton__xZz2a:active {
+  transform: translateY(0);
+}
+.page_container__VR9j1 .page_card__Xczdt .page_help__mO73L {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e2e8f0;
+  text-align: center;
+}
+.page_container__VR9j1 .page_card__Xczdt .page_help__mO73L p {
+  color: #94a3b8;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+@keyframes page_slideUp__ca70J {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+@media (max-width: 640px) {
+  .page_container__VR9j1 {
+    padding: 0.75rem;
+  }
+  .page_container__VR9j1 .page_card__Xczdt {
+    padding: 1.5rem;
+    margin: 0.5rem;
+  }
+  .page_container__VR9j1 .page_card__Xczdt .page_header__fsg_D .page_title__TMs3p {
+    font-size: 1.5rem;
+  }
+  .page_container__VR9j1 .page_card__Xczdt .page_header__fsg_D .page_subtitle__UyXSS {
+    font-size: 0.8rem;
+  }
+  .page_container__VR9j1 .page_card__Xczdt .page_form__XvCU1 {
+    gap: 1.25rem;
+  }
+  .page_container__VR9j1 .page_card__Xczdt .page_form__XvCU1 .page_submitButton__xZz2a {
+    height: 2.5rem;
+    font-size: 0.8rem;
+  }
+}
+@media (max-width: 480px) {
+  .page_container__VR9j1 .page_card__Xczdt {
+    padding: 1.25rem;
+  }
+  .page_container__VR9j1 .page_card__Xczdt .page_header__fsg_D .page_title__TMs3p {
+    font-size: 1.25rem;
+  }
+}

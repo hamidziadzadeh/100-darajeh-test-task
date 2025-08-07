@@ -1,0 +1,314 @@
+/*!****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[9].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[9].use[3]!./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[11].oneOf[9].use[4]!./node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[11].oneOf[9].use[5]!./components/ui/Button.module.scss ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/**
+ * @fileoverview Button component styles
+ * @author Auth Dashboard App
+ * @version 1.0.0
+ */
+.Button_button__wJ2oa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+  border: none;
+  font-family: "Vazirmatn", sans-serif;
+  font-feature-settings: "ss01";
+}
+.Button_button__wJ2oa:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none !important;
+}
+.Button_button__wJ2oa:focus {
+  outline: none;
+}
+.Button_button__wJ2oa.Button_sm__eEMwh {
+  padding: 0.5rem 1rem;
+  font-size: 0.75rem;
+  border-radius: 0.375rem;
+}
+.Button_button__wJ2oa.Button_md__vJ78A {
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  border-radius: 0.5rem;
+}
+.Button_button__wJ2oa.Button_lg__dz5rf {
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+}
+.Button_button__wJ2oa.Button_primary__LZ1Qi {
+  background: #3b82f6;
+  color: #ffffff;
+}
+.Button_button__wJ2oa.Button_primary__LZ1Qi:hover:not(:disabled) {
+  background: #2563eb;
+  transform: translateY(-1px);
+}
+.Button_button__wJ2oa.Button_primary__LZ1Qi:active:not(:disabled) {
+  background: #1d4ed8;
+  transform: translateY(0);
+}
+.Button_button__wJ2oa.Button_secondary__wCYus {
+  background: #f8fafc;
+  color: #374151;
+  border: 1px solid #e2e8f0;
+}
+.Button_button__wJ2oa.Button_secondary__wCYus:hover:not(:disabled) {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  transform: translateY(-1px);
+}
+.Button_button__wJ2oa.Button_secondary__wCYus:active:not(:disabled) {
+  background: #e2e8f0;
+  transform: translateY(0);
+}
+.Button_button__wJ2oa .Button_spinner__mwluG {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid transparent;
+  border-top: 2px solid currentColor;
+  border-radius: 50%;
+  animation: Button_spin__RJyHj 1s linear infinite;
+  margin-left: 0.5rem;
+}
+.Button_button__wJ2oa .Button_spinner__mwluG .Button_spinnerInner__q0ccZ {
+  display: none;
+}
+
+@keyframes Button_spin__RJyHj {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-color-scheme: dark) {
+  .Button_button__wJ2oa.Button_secondary__wCYus {
+    background: #374151;
+    color: #f9fafb;
+    border-color: #4b5563;
+  }
+  .Button_button__wJ2oa.Button_secondary__wCYus:hover:not(:disabled) {
+    background: #4b5563;
+    border-color: #6b7280;
+  }
+  .Button_button__wJ2oa.Button_secondary__wCYus:active:not(:disabled) {
+    background: #4b5563;
+  }
+}
+/*!**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[9].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[9].use[3]!./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[11].oneOf[9].use[4]!./node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[11].oneOf[9].use[5]!./app/dashboard/page.module.scss ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/**
+ * @fileoverview Dashboard page styles
+ * @author Auth Dashboard App
+ * @version 1.0.0
+ */
+.page_container__WPV_H {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding: 1.5rem;
+  direction: rtl;
+  font-family: "Vazirmatn", sans-serif;
+  font-feature-settings: "ss01";
+}
+.page_container__WPV_H .page_header__Wmxl3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+}
+.page_container__WPV_H .page_header__Wmxl3 .page_welcome__ATCdj .page_title__5SmLO {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 0.25rem;
+}
+.page_container__WPV_H .page_header__Wmxl3 .page_welcome__ATCdj .page_subtitle__hK31a {
+  color: #64748b;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.page_container__WPV_H .page_content__ZjlW_ {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: 1.5rem;
+  gap: 1.5rem;
+}
+.page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  transition: all 0.2s ease-in-out;
+}
+.page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo:hover {
+  transform: translateY(-2px);
+  border-color: #cbd5e1;
+}
+.page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo .page_cardTitle__brlAE {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.75rem;
+  text-align: center;
+}
+.page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo .page_userInfo__pOEQ_ {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo .page_userInfo__pOEQ_ .page_infoRow__d4DkP {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #f1f5f9;
+  transition: all 0.2s ease-in-out;
+}
+.page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo .page_userInfo__pOEQ_ .page_infoRow__d4DkP:last-child {
+  border-bottom: none;
+}
+.page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo .page_userInfo__pOEQ_ .page_infoRow__d4DkP:hover {
+  background: #f8fafc;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  margin: 0 -0.25rem;
+}
+.page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo .page_userInfo__pOEQ_ .page_infoRow__d4DkP .page_label__aqZ82 {
+  font-weight: 600;
+  color: #374151;
+  min-width: 80px;
+  font-size: 0.875rem;
+}
+.page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo .page_userInfo__pOEQ_ .page_infoRow__d4DkP .page_value__y9pPo {
+  color: #1e293b;
+  text-align: left;
+  word-break: break-word;
+  font-weight: 500;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+.page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo .page_avatar__NLf5k {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+.page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo .page_avatar__NLf5k .page_avatarImage__xQiVQ {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #e2e8f0;
+  transition: all 0.2s ease-in-out;
+}
+.page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo .page_avatar__NLf5k .page_avatarImage__xQiVQ:hover {
+  transform: scale(1.05);
+  border-color: #cbd5e1;
+}
+.page_container__WPV_H .page_loading__9_6EO {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+  gap: 1rem;
+}
+.page_container__WPV_H .page_loading__9_6EO .page_spinner__bdTNT {
+  width: 3rem;
+  height: 3rem;
+  border: 3px solid #e2e8f0;
+  border-top: 3px solid #3b82f6;
+  border-radius: 50%;
+  animation: page_spin__LBq3h 1s linear infinite;
+}
+.page_container__WPV_H .page_loading__9_6EO p {
+  color: #64748b;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+@keyframes page_spin__LBq3h {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@media (max-width: 1024px) {
+  .page_container__WPV_H .page_content__ZjlW_ {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+@media (max-width: 768px) {
+  .page_container__WPV_H {
+    padding: 1rem;
+  }
+  .page_container__WPV_H .page_header__Wmxl3 {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+    padding: 1.25rem;
+  }
+  .page_container__WPV_H .page_header__Wmxl3 .page_welcome__ATCdj .page_title__5SmLO {
+    font-size: 1.25rem;
+  }
+  .page_container__WPV_H .page_header__Wmxl3 .page_welcome__ATCdj .page_subtitle__hK31a {
+    font-size: 0.8rem;
+  }
+  .page_container__WPV_H .page_content__ZjlW_ {
+    gap: 1rem;
+  }
+  .page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo {
+    padding: 1.25rem;
+  }
+  .page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo .page_userInfo__pOEQ_ .page_infoRow__d4DkP {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    text-align: right;
+  }
+  .page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo .page_userInfo__pOEQ_ .page_infoRow__d4DkP .page_value__y9pPo {
+    text-align: right;
+    width: 100%;
+  }
+  .page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo .page_avatar__NLf5k .page_avatarImage__xQiVQ {
+    width: 100px;
+    height: 100px;
+  }
+}
+@media (max-width: 480px) {
+  .page_container__WPV_H {
+    padding: 0.75rem;
+  }
+  .page_container__WPV_H .page_header__Wmxl3 {
+    padding: 1rem;
+  }
+  .page_container__WPV_H .page_header__Wmxl3 .page_welcome__ATCdj .page_title__5SmLO {
+    font-size: 1.125rem;
+  }
+  .page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo {
+    padding: 1rem;
+  }
+  .page_container__WPV_H .page_content__ZjlW_ .page_card__Tt6Bo .page_avatar__NLf5k .page_avatarImage__xQiVQ {
+    width: 80px;
+    height: 80px;
+  }
+}

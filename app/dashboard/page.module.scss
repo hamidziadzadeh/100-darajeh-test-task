@@ -1,0 +1,251 @@
+/**
+ * @fileoverview Dashboard page styles
+ * @author Auth Dashboard App
+ * @version 1.0.0
+ */
+
+.container {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding: 1.5rem;
+  direction: rtl;
+  font-family: "Vazirmatn", sans-serif;
+  font-feature-settings: "ss01";
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+
+    .welcome {
+      .title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: #1e293b;
+        margin-bottom: 0.25rem;
+      }
+
+      .subtitle {
+        color: #64748b;
+        font-size: 0.875rem;
+        font-weight: 500;
+      }
+    }
+  }
+
+  .content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 0.75rem;
+      padding: 1.5rem;
+      transition: all 0.2s ease-in-out;
+
+      &:hover {
+        transform: translateY(-2px);
+        border-color: #cbd5e1;
+      }
+
+      .cardTitle {
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: #1e293b;
+        margin-bottom: 1.5rem;
+        border-bottom: 1px solid #e2e8f0;
+        padding-bottom: 0.75rem;
+        text-align: center;
+      }
+
+      .userInfo {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+
+        .infoRow {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 0.75rem 0;
+          border-bottom: 1px solid #f1f5f9;
+          transition: all 0.2s ease-in-out;
+
+          &:last-child {
+            border-bottom: none;
+          }
+
+          &:hover {
+            background: #f8fafc;
+            border-radius: 0.5rem;
+            padding: 0.75rem;
+            margin: 0 -0.25rem;
+          }
+
+          .label {
+            font-weight: 600;
+            color: #374151;
+            min-width: 80px;
+            font-size: 0.875rem;
+          }
+
+          .value {
+            color: #1e293b;
+            text-align: left;
+            word-break: break-word;
+            font-weight: 500;
+            font-size: 0.875rem;
+            line-height: 1.4;
+          }
+        }
+      }
+
+      .avatar {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 1rem;
+
+        .avatarImage {
+          width: 120px;
+          height: 120px;
+          border-radius: 50%;
+          object-fit: cover;
+          border: 3px solid #e2e8f0;
+          transition: all 0.2s ease-in-out;
+
+          &:hover {
+            transform: scale(1.05);
+            border-color: #cbd5e1;
+          }
+        }
+      }
+    }
+  }
+
+  .loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 50vh;
+    gap: 1rem;
+
+    .spinner {
+      width: 3rem;
+      height: 3rem;
+      border: 3px solid #e2e8f0;
+      border-top: 3px solid #3b82f6;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+
+    p {
+      color: #64748b;
+      font-size: 1rem;
+      font-weight: 500;
+    }
+  }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@media (max-width: 1024px) {
+  .container {
+    .content {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+
+    .header {
+      flex-direction: column;
+      gap: 1rem;
+      text-align: center;
+      padding: 1.25rem;
+
+      .welcome {
+        .title {
+          font-size: 1.25rem;
+        }
+
+        .subtitle {
+          font-size: 0.8rem;
+        }
+      }
+    }
+
+    .content {
+      gap: 1rem;
+
+      .card {
+        padding: 1.25rem;
+
+        .userInfo {
+          .infoRow {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.5rem;
+            text-align: right;
+
+            .value {
+              text-align: right;
+              width: 100%;
+            }
+          }
+        }
+
+        .avatar {
+          .avatarImage {
+            width: 100px;
+            height: 100px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0.75rem;
+
+    .header {
+      padding: 1rem;
+
+      .welcome {
+        .title {
+          font-size: 1.125rem;
+        }
+      }
+    }
+
+    .content {
+      .card {
+        padding: 1rem;
+
+        .avatar {
+          .avatarImage {
+            width: 80px;
+            height: 80px;
+          }
+        }
+      }
+    }
+  }
+} 

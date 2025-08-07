@@ -1,0 +1,53 @@
+Arguments: 
+  /Users/harvey/.nvm/versions/node/v22.12.0/bin/node /Users/harvey/.cache/node/corepack/yarn/1.22.19/bin/yarn.js
+
+PATH: 
+  /Users/harvey/.nvm/versions/node/v22.12.0/bin:/opt/homebrew/opt/util-linux/sbin:/opt/homebrew/opt/util-linux/bin:/Users/harvey/.nvm/versions/node/v16.20.2/bin:/opt/local/bin:/opt/local/sbin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/go/bin:/Library/Apple/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/Users/harvey/development/flutter/bin:/opt/homebrew/opt/util-linux/sbin:/opt/homebrew/opt/util-linux/bin:/Users/harvey/.nvm/versions/node/v16.20.2/bin:/opt/local/bin:/opt/local/sbin:/opt/homebrew/bin:/opt/homebrew/sbin
+
+Yarn version: 
+  1.22.19
+
+Node version: 
+  22.12.0
+
+Platform: 
+  darwin arm64
+
+Trace: 
+  Error: ENOENT: no such file or directory, open '/Users/harvey/Library/Caches/Yarn/v6/npm-@next-swc-darwin-arm64-14.0.4-27b1854c2cd04eb1d5e75081a1a792ad91526618-integrity/node_modules/@next/swc-darwin-arm64/.yarn-metadata.json'
+
+npm manifest: 
+  {
+    "name": "auth-dashboard-app",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+      "dev": "next dev",
+      "build": "next build",
+      "start": "next start",
+      "lint": "next lint"
+    },
+    "dependencies": {
+      "next": "14.0.4",
+      "react": "^18",
+      "react-dom": "^18",
+      "react-hook-form": "^7.48.2",
+      "@hookform/resolvers": "^3.3.2",
+      "zod": "^3.22.4"
+    },
+    "devDependencies": {
+      "@types/node": "^20",
+      "@types/react": "^18",
+      "@types/react-dom": "^18",
+      "eslint": "^8",
+      "eslint-config-next": "14.0.4",
+      "sass": "^1.69.5",
+      "typescript": "^5"
+    }
+  }
+
+yarn manifest: 
+  No manifest
+
+Lockfile: 
+  No lockfile

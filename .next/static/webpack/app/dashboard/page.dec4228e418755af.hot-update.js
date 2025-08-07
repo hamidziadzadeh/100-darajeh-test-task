@@ -1,0 +1,21 @@
+/*
+ * ATTENTION: An "eval-source-map" devtool has been used.
+ * This devtool is neither made for production nor for readable output files.
+ * It uses "eval()" calls to create a separate source file with attached SourceMaps in the browser devtools.
+ * If you are trying to read the output file, select a different devtool (https://webpack.js.org/configuration/devtool/)
+ * or disable the default devtool with "devtool: false".
+ * If you are looking for production-ready output files, see mode: "production" (https://webpack.js.org/configuration/mode/).
+ */
+self["webpackHotUpdate_N_E"]("app/dashboard/page",{
+
+/***/ "(app-pages-browser)/./app/dashboard/page.module.scss":
+/*!****************************************!*\
+  !*** ./app/dashboard/page.module.scss ***!
+  \****************************************/
+/***/ (function(module, __unused_webpack_exports, __webpack_require__) {
+
+eval(__webpack_require__.ts("// extracted by mini-css-extract-plugin\nmodule.exports = {\"container\":\"page_container__WPV_H\",\"header\":\"page_header__Wmxl3\",\"welcome\":\"page_welcome__ATCdj\",\"title\":\"page_title__5SmLO\",\"subtitle\":\"page_subtitle__hK31a\",\"content\":\"page_content__ZjlW_\",\"card\":\"page_card__Tt6Bo\",\"cardTitle\":\"page_cardTitle__brlAE\",\"userInfo\":\"page_userInfo__pOEQ_\",\"infoRow\":\"page_infoRow__d4DkP\",\"label\":\"page_label__aqZ82\",\"value\":\"page_value__y9pPo\",\"avatar\":\"page_avatar__NLf5k\",\"avatarImage\":\"page_avatarImage__xQiVQ\",\"loading\":\"page_loading__9_6EO\",\"spinner\":\"page_spinner__bdTNT\",\"spin\":\"page_spin__LBq3h\"};\n    if(true) {\n      // 1754566489939\n      var cssReload = __webpack_require__(/*! ./node_modules/next/dist/compiled/mini-css-extract-plugin/hmr/hotModuleReplacement.js */ \"(app-pages-browser)/./node_modules/next/dist/compiled/mini-css-extract-plugin/hmr/hotModuleReplacement.js\")(module.id, {\"publicPath\":\"/_next/\",\"esModule\":false,\"locals\":true});\n      module.hot.dispose(cssReload);\n      \n    }\n  \nmodule.exports.__checksum = \"950e12ad2fca\"\n//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiKGFwcC1wYWdlcy1icm93c2VyKS8uL2FwcC9kYXNoYm9hcmQvcGFnZS5tb2R1bGUuc2NzcyIsIm1hcHBpbmdzIjoiQUFBQTtBQUNBLGtCQUFrQjtBQUNsQixPQUFPLElBQVU7QUFDakI7QUFDQSxzQkFBc0IsbUJBQU8sQ0FBQyx3TUFBcUgsY0FBYyxzREFBc0Q7QUFDdk4sTUFBTSxVQUFVO0FBQ2hCO0FBQ0E7QUFDQTtBQUNBLHlCQUF5QiIsInNvdXJjZXMiOlsid2VicGFjazovL19OX0UvLi9hcHAvZGFzaGJvYXJkL3BhZ2UubW9kdWxlLnNjc3M/Zjk1NSJdLCJzb3VyY2VzQ29udGVudCI6WyIvLyBleHRyYWN0ZWQgYnkgbWluaS1jc3MtZXh0cmFjdC1wbHVnaW5cbm1vZHVsZS5leHBvcnRzID0ge1wiY29udGFpbmVyXCI6XCJwYWdlX2NvbnRhaW5lcl9fV1BWX0hcIixcImhlYWRlclwiOlwicGFnZV9oZWFkZXJfX1dteGwzXCIsXCJ3ZWxjb21lXCI6XCJwYWdlX3dlbGNvbWVfX0FUQ2RqXCIsXCJ0aXRsZVwiOlwicGFnZV90aXRsZV9fNVNtTE9cIixcInN1YnRpdGxlXCI6XCJwYWdlX3N1YnRpdGxlX19oSzMxYVwiLFwiY29udGVudFwiOlwicGFnZV9jb250ZW50X19aamxXX1wiLFwiY2FyZFwiOlwicGFnZV9jYXJkX19UdDZCb1wiLFwiY2FyZFRpdGxlXCI6XCJwYWdlX2NhcmRUaXRsZV9fYnJsQUVcIixcInVzZXJJbmZvXCI6XCJwYWdlX3VzZXJJbmZvX19wT0VRX1wiLFwiaW5mb1Jvd1wiOlwicGFnZV9pbmZvUm93X19kNERrUFwiLFwibGFiZWxcIjpcInBhZ2VfbGFiZWxfX2FxWjgyXCIsXCJ2YWx1ZVwiOlwicGFnZV92YWx1ZV9feTlwUG9cIixcImF2YXRhclwiOlwicGFnZV9hdmF0YXJfX05MZjVrXCIsXCJhdmF0YXJJbWFnZVwiOlwicGFnZV9hdmF0YXJJbWFnZV9feFFpVlFcIixcImxvYWRpbmdcIjpcInBhZ2VfbG9hZGluZ19fOV82RU9cIixcInNwaW5uZXJcIjpcInBhZ2Vfc3Bpbm5lcl9fYmRUTlRcIixcInNwaW5cIjpcInBhZ2Vfc3Bpbl9fTEJxM2hcIn07XG4gICAgaWYobW9kdWxlLmhvdCkge1xuICAgICAgLy8gMTc1NDU2NjQ4OTkzOVxuICAgICAgdmFyIGNzc1JlbG9hZCA9IHJlcXVpcmUoXCIvVXNlcnMvaGFydmV5L0Rlc2t0b3AvdGVzdC10YXNrL25vZGVfbW9kdWxlcy9uZXh0L2Rpc3QvY29tcGlsZWQvbWluaS1jc3MtZXh0cmFjdC1wbHVnaW4vaG1yL2hvdE1vZHVsZVJlcGxhY2VtZW50LmpzXCIpKG1vZHVsZS5pZCwge1wicHVibGljUGF0aFwiOlwiL19uZXh0L1wiLFwiZXNNb2R1bGVcIjpmYWxzZSxcImxvY2Fsc1wiOnRydWV9KTtcbiAgICAgIG1vZHVsZS5ob3QuZGlzcG9zZShjc3NSZWxvYWQpO1xuICAgICAgXG4gICAgfVxuICBcbm1vZHVsZS5leHBvcnRzLl9fY2hlY2tzdW0gPSBcIjk1MGUxMmFkMmZjYVwiXG4iXSwibmFtZXMiOltdLCJzb3VyY2VSb290IjoiIn0=\n//# sourceURL=webpack-internal:///(app-pages-browser)/./app/dashboard/page.module.scss\n"));
+
+/***/ })
+
+});
